@@ -119,7 +119,7 @@ dependencies = [
 
 [[package]]
 name = "cipherbox-pqc-core"
-version = "0.7.0"
+version = "0.8.1"
 dependencies = [
  "argon2",
  "base64",
@@ -132,7 +132,7 @@ dependencies = [
 
 [[package]]
 name = "cipherbox-pqc-wasm"
-version = "0.7.0"
+version = "0.8.1"
 dependencies = [
  "cipherbox-pqc-core",
  "getrandom 0.2.17",

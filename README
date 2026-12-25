@@ -7,7 +7,7 @@
              chunked file encryption, Argon2id + ChaCha20-Poly1305,
              and secret-derived rooms.
 
-                          Version 0.7.0  |  MIT License
+                          Version 0.8.1  |  MIT License
                           Status: UNAUDITED. See top-level README.
 
 ================================================================================
